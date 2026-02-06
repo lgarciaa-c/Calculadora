@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Calculadora.Formularios;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -34,13 +35,19 @@ namespace Calculadora
 
         private void registroDePersonasToolStripMenuItem_Click(object sender, EventArgs e)
         {
-           
+
         }
 
         private void registrToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Formularios.Form2 registro = new Formularios.Form2();
             registro.Show();
+        }
+
+        private void relojToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmTemporizadores Reloj = new FrmTemporizadores();
+        Reloj.Show();
         }
     }
 }

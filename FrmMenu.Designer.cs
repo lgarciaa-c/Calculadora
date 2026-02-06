@@ -36,6 +36,8 @@
             ordenamientoToolStripMenuItem = new ToolStripMenuItem();
             burbujaToolStripMenuItem = new ToolStripMenuItem();
             FrmRegistro = new ToolStripMenuItem();
+            temporizadorToolStripMenuItem = new ToolStripMenuItem();
+            relojToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -64,7 +66,7 @@
             // 
             // archivosToolStripMenuItem
             // 
-            archivosToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { calculadoraSimpleToolStripMenuItem, ordenamientoToolStripMenuItem, FrmRegistro });
+            archivosToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { calculadoraSimpleToolStripMenuItem, ordenamientoToolStripMenuItem, FrmRegistro, temporizadorToolStripMenuItem });
             archivosToolStripMenuItem.Name = "archivosToolStripMenuItem";
             archivosToolStripMenuItem.Size = new Size(86, 20);
             archivosToolStripMenuItem.Text = "Aplicaciones";
@@ -97,6 +99,20 @@
             FrmRegistro.Text = "Registro";
             FrmRegistro.Click += registrToolStripMenuItem_Click;
             // 
+            // temporizadorToolStripMenuItem
+            // 
+            temporizadorToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { relojToolStripMenuItem });
+            temporizadorToolStripMenuItem.Name = "temporizadorToolStripMenuItem";
+            temporizadorToolStripMenuItem.Size = new Size(180, 22);
+            temporizadorToolStripMenuItem.Text = "Temporizador";
+            // 
+            // relojToolStripMenuItem
+            // 
+            relojToolStripMenuItem.Name = "relojToolStripMenuItem";
+            relojToolStripMenuItem.Size = new Size(180, 22);
+            relojToolStripMenuItem.Text = "Reloj";
+            relojToolStripMenuItem.Click += relojToolStripMenuItem_Click;
+            // 
             // FrmMenu
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -122,5 +138,7 @@
         private ToolStripMenuItem ordenamientoToolStripMenuItem;
         private ToolStripMenuItem burbujaToolStripMenuItem;
         private ToolStripMenuItem FrmRegistro;
+        private ToolStripMenuItem temporizadorToolStripMenuItem;
+        private ToolStripMenuItem relojToolStripMenuItem;
     }
 }
