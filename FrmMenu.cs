@@ -47,7 +47,25 @@ namespace Calculadora
         private void relojToolStripMenuItem_Click(object sender, EventArgs e)
         {
             FrmTemporizadores Reloj = new FrmTemporizadores();
-        Reloj.Show();
+            Reloj.Show();
+        }
+
+        private void editorToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmEditor editor = new FrmEditor();
+            editor.Show();
+        }
+
+        private void contadorToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmContador contador = new FrmContador();
+            contador.Show();
+        }
+
+        private void xMLDirectorioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmXMLAcces xml = new FrmXMLAcces();
+            xml.Show();
         }
     }
 }

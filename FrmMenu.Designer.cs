@@ -38,6 +38,9 @@
             FrmRegistro = new ToolStripMenuItem();
             temporizadorToolStripMenuItem = new ToolStripMenuItem();
             relojToolStripMenuItem = new ToolStripMenuItem();
+            editorToolStripMenuItem = new ToolStripMenuItem();
+            contadorToolStripMenuItem = new ToolStripMenuItem();
+            xMLDirectorioToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -66,7 +69,7 @@
             // 
             // archivosToolStripMenuItem
             // 
-            archivosToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { calculadoraSimpleToolStripMenuItem, ordenamientoToolStripMenuItem, FrmRegistro, temporizadorToolStripMenuItem });
+            archivosToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { calculadoraSimpleToolStripMenuItem, ordenamientoToolStripMenuItem, FrmRegistro, temporizadorToolStripMenuItem, editorToolStripMenuItem, contadorToolStripMenuItem, xMLDirectorioToolStripMenuItem });
             archivosToolStripMenuItem.Name = "archivosToolStripMenuItem";
             archivosToolStripMenuItem.Size = new Size(86, 20);
             archivosToolStripMenuItem.Text = "Aplicaciones";
@@ -109,9 +112,30 @@
             // relojToolStripMenuItem
             // 
             relojToolStripMenuItem.Name = "relojToolStripMenuItem";
-            relojToolStripMenuItem.Size = new Size(180, 22);
+            relojToolStripMenuItem.Size = new Size(100, 22);
             relojToolStripMenuItem.Text = "Reloj";
             relojToolStripMenuItem.Click += relojToolStripMenuItem_Click;
+            // 
+            // editorToolStripMenuItem
+            // 
+            editorToolStripMenuItem.Name = "editorToolStripMenuItem";
+            editorToolStripMenuItem.Size = new Size(180, 22);
+            editorToolStripMenuItem.Text = "Editor";
+            editorToolStripMenuItem.Click += editorToolStripMenuItem_Click;
+            // 
+            // contadorToolStripMenuItem
+            // 
+            contadorToolStripMenuItem.Name = "contadorToolStripMenuItem";
+            contadorToolStripMenuItem.Size = new Size(180, 22);
+            contadorToolStripMenuItem.Text = "Contador";
+            contadorToolStripMenuItem.Click += contadorToolStripMenuItem_Click;
+            // 
+            // xMLDirectorioToolStripMenuItem
+            // 
+            xMLDirectorioToolStripMenuItem.Name = "xMLDirectorioToolStripMenuItem";
+            xMLDirectorioToolStripMenuItem.Size = new Size(180, 22);
+            xMLDirectorioToolStripMenuItem.Text = "XML Directorio";
+            xMLDirectorioToolStripMenuItem.Click += xMLDirectorioToolStripMenuItem_Click;
             // 
             // FrmMenu
             // 
@@ -140,5 +164,8 @@
         private ToolStripMenuItem FrmRegistro;
         private ToolStripMenuItem temporizadorToolStripMenuItem;
         private ToolStripMenuItem relojToolStripMenuItem;
+        private ToolStripMenuItem editorToolStripMenuItem;
+        private ToolStripMenuItem contadorToolStripMenuItem;
+        private ToolStripMenuItem xMLDirectorioToolStripMenuItem;
     }
 }
