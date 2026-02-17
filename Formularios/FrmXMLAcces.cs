@@ -26,13 +26,22 @@ namespace Calculadora.Formularios
             for (int i =0; i<dgvPersonas.Rows.Count; i++)
             {
                 xml.Add(
-                    new XElement("Personas"),
-                    new XAttribute("id", dgvPersonas.Rows[i].Cells[0].Value),
+                    new XElement("Persona"),
+                    new XAttribute("ID", dgvPersonas.Rows[i].Cells[0].Value),
                     new XElement("Personas", dgvPersonas.Rows[i].Cells[1].Value),
                     new XElement("Telefono", dgvPersonas.Rows[i].Cells[2].Value));
 
             }
-            xml.Save("Archivo.xml");
+            try
+            {
+                xml.Save("Archivo.xml");
+                MessageBox.Show("Guardado ", "Sistema", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.ToString());
+            }
         }
     }
 }
